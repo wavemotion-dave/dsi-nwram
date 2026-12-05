@@ -14,6 +14,7 @@ The Nintendo DSi features **768 KB** of *New Working RAM* (NWRAM), of which **51
 * **32-bit Bus Width:** Fast throughput even without caching.
 * **Ideal for Bulk Data & LUTs:** Great for storing large lookup tables or staging memory buffers to copy in and out of Main RAM.
 * **Cache Friendly:** Because NWRAM is uncached by default, accessing it relieves pressure on the preciously small ARM9 data cache—preventing large reads/writes from evicting active data lines.
+* **No Bus Contention:** ARM7 and DMA transfers can continue on their merry way.
 
 ---
 
