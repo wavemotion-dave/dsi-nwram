@@ -20,7 +20,7 @@ The Nintendo DSi features **768 KB** of *New Working RAM* (NWRAM), of which **51
 
 ## API Usage
 
-### `WRAM_Allocate()`
+### `ptr = WRAM_Allocate(WRAM_SIZE_256K or WRAM_SIZE_512K)`
 
 Returns a pointer to the start of a **256 KB** or **512 KB** chunk of NWRAM when running in DSi mode. 
 
